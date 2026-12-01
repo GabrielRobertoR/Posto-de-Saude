@@ -1,0 +1,59 @@
+@startuml
+' Modelo de dados do Meu Postinho - classes e variaveis de lib/main.dart
+' Sem banco de dados: os dados ficam em memoria na classe AppData.
+title Modelo de dados (em memoria)
+skinparam classAttributeIconSize 0
+hide empty methods
+
+class AppData {
+  + {static} usuario : Usuario
+  + {static} agendamentos : List<Agendamento>
+  + {static} remedios : List<Remedio>
+  + {static} avisos : List<Aviso>
+  + {static} especialidades : List<String>
+  + {static} dias : List<String>
+  + {static} horarios : List<String>
+  + {static} medicos : Map<String, String>
+  --
+  + {static} primeiroNome() : String
+}
+
+class Usuario {
+  + nome : String
+  + cpf : String
+  + nascimento : String
+  + sus : String
+  + telefone : String
+  + email : String
+  + senha : String
+}
+
+class Agendamento {
+  + medico : String
+  + especialidade : String
+  + data : String
+  + status : String
+}
+
+class Remedio {
+  + nome : String
+  + dose : String
+  + hora : String
+  + tomado : bool
+}
+
+class Aviso {
+  + titulo : String
+  + quando : String
+  + texto : String
+}
+
+AppData "1" *-- "1" Usuario
+AppData "1" *-- "0..*" Agendamento
+AppData "1" *-- "0..*" Remedio
+AppData "1" *-- "0..*" Aviso
+
+note right of Agendamento
+  status: Pendente | Confirmada | Cancelada
+end note
+@enduml
