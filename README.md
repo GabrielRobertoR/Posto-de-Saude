@@ -40,8 +40,8 @@ Usuário de teste: `gabriel@email.com` · senha `123456`.
 | Artefato | Onde está |
 |---|---|
 | Requisitos funcionais e não funcionais, requisito de domínio, histórias, MoSCoW e matriz v1 | [`docs/ESPECIFICAÇÃO DE REQUISITOS — SISTEMA PARA  POSTOS DE SAÚDE.pdf`](<docs/ESPECIFICAÇÃO DE REQUISITOS — SISTEMA PARA  POSTOS DE SAÚDE.pdf>) |
-| Matriz de rastreabilidade (requisitos × modelagem × implementação) | [`docs/requisitos/matriz_de_rastreabilidade.md`](docs/requisitos/matriz_de_rastreabilidade.md) |
+| Matriz de rastreabilidade (requisitos × modelagem × implementação) | [`docs/requisitos/matriz_de_rastreabilidade.md`](docs/requisitos/matriz-de-rastreabilidade.md) |
 | Arquitetura (atributos de qualidade, C4, ADR-001) | [`docs/Arquitetura de Software - Meu Postinho.docx`](<docs/Arquitetura de Software - Meu Postinho.docx>) |
 | Diagramas UML (casos de uso, caso de uso textual, classes, sequência, estados) | [`docs/modelos/`](docs/modelos/) (`01` a `05`) e as imagens em `docs/modelos/imagens geradas/` |
-| Modelo de dados | [`docs/modelos/06_modelo_de_dados.puml`](docs/modelos/06_modelo_de_dados.puml) · [`docs/modelos/06_modelo_de_dados.md`](docs/modelos/06_modelo_de_dados.md) |
+| Modelo de dados | [`docs/modelos/06_modelo_de_dados.puml`](docs/modelos/06_modelo_de_dados.puml) · [`docs/modelos/modelo_de_dados.md`](docs/modelos/modelo_de_dados.md) |
 | Código-fonte | [`lib/main.dart`](lib/main.dart) |
